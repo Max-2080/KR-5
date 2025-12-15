@@ -1,23 +1,31 @@
-# color-palette-generator
+Color Palette Generator - это веб-приложение для создания и управления цветовыми палитрами. Приложение позволяет пользователям генерировать гармоничные сочетания цветов, экспортировать их в различных форматах и использовать в дизайн-проектах.
 
-This template should help get you started developing with Vue 3 in Vite.
+Основные функции
+Генерация палитр - создание цветовых схем на основе различных алгоритмов
 
-## Recommended IDE Setup
+Настройка параметров - выбор количества цветов, типа палитры, яркости и насыщенности
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+Экспорт палитр - сохранение цветов в форматах HEX, RGB, CSS, PNG и SVG
 
-## Recommended Browser Setup
+Предпросмотр - визуализация палитры в различных контекстах
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd) 
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+Копирование цветов - быстрая копия цветовых значений в буфер обмена
 
-## Customize configuration
+Технологии
+Vue.js 3 - фронтенд-фреймворк
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+Vite - сборщик проекта
+
+Vue Router - маршрутизация
+
+QRCode - генерация QR-кодов для экспорта
+
+Установка и запуск
+Требования
+Node.js версии 16 или выше
+
+npm или yarn
+
 
 ## Project Setup
 
