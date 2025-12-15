@@ -44,3 +44,15 @@ npm run dev
 ```sh
 npm run build
 ```
+В прикрепленных файлах ниже находятся скриншоты работоспособности и функционала приложения 
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/7391692b-cc8a-4372-a5dd-9ab90ee7fe6a" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/0a1b15ee-096d-457a-aaee-dd2a8cc7c5a0" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/42da94b5-c961-4a37-99f1-afc3a3c71cc3" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/9a05e6cd-0a7d-40b1-a8aa-26fe3bebc9ae" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/c25a49c4-ad82-48ac-98c3-343909e6db4b" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/96c24bc3-bace-40a9-b5b6-64b154a5c65a" />
+
+
+
+
+
